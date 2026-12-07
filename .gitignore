@@ -1,0 +1,66 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.python-version
+
+# ---- uv / virtualenv ----
+.venv/
+venv/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+notebooks/**/*.nbconvert.ipynb
+
+# ---- Environment ----
+.env
+.env.*
+!.env.example
+
+# ---- Project data (keep folder placeholders) ----
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/splits/*
+!data/splits/.gitkeep
+
+# ---- Models / checkpoints (large binaries) ----
+models/base/*
+!models/base/.gitkeep
+models/lora/*
+!models/lora/.gitkeep
+models/qlora/*
+!models/qlora/.gitkeep
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# ---- Training artifacts ----
+outputs/checkpoints/*
+!outputs/checkpoints/.gitkeep
+outputs/predictions/*
+!outputs/predictions/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+wandb/
+runs/
+lightning_logs/
+*.log
+
+# ---- Hugging Face / caches ----
+.cache/
+hf_cache/
+
+# ---- Evaluation reports ----
+reports/**/*.json
+reports/**/*.csv
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/
