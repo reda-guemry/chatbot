@@ -34,6 +34,10 @@ models/lora/*
 !models/lora/.gitkeep
 models/qlora/*
 !models/qlora/.gitkeep
+models/final/*
+!models/final/.gitkeep
+models/merged_final/*
+!models/merged_final/.gitkeep
 *.safetensors
 *.bin
 *.pt

@@ -1,0 +1,25 @@
+# Project configuration (used by src/chatbot/config.py)
+
+[project]
+base_model_name = "Qwen/Qwen2.5-1.5B-Instruct"
+dataset_name = "bitext/Bitext-customer-support-llm-chatbot-training-dataset"
+dataset_processed_name = "bitext_customer_support_conversational"
+system_prompt = "You are SupportMind AI, a professional e-commerce customer support assistant. Provide helpful, accurate and polite responses. Do not invent customer or order information."
+max_new_tokens = 128
+
+[paths]
+# Relative to project root
+data_raw_dir = "data/raw"
+data_interim_dir = "data/interim"
+data_processed_dir = "data/processed"
+data_splits_dir = "data/splits"
+models_dir = "models"
+base_model_dir = "models/base"
+lora_adapter_dir = "models/lora/adapters"
+qlora_adapter_dir = "models/qlora/adapters"
+final_model_dir = "models/final"  # chosen/final model used by the app
+merged_model_dir = "models/merged_final"
+
+[training]
+seed = 42
+test_size = 0.1
